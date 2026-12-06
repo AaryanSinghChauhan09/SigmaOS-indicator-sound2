@@ -2,6 +2,8 @@
 name = "sigmaos_indicator_sound2"
 version = "0.1.0"
 edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS indicator-sound2 component"
 
 [lib]
 name = "sigmaos_indicator_sound2"

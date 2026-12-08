@@ -5,6 +5,6 @@ version = "0.1.0"
 tier = 2
 
 [consolidation]
-canonical = "SigmaOS-indicator-sound"
-consolidated_into = "SigmaOS-indicator-sound"
+canonical = "SigmaOS-player"
+consolidated_into = "SigmaOS-player"
 status = "alias"

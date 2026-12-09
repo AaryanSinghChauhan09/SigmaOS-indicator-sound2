@@ -17,7 +17,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-indicator-sound2.git
-- **Unpushed commits:** 5
+- **Unpushed commits:** 6
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
@@ -25,7 +25,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## AI agent rules for future development
 
-Inspired by: Inspired by GNOME sound indicator 
+Inspired by: indicator-sound
 - Study the named open-source counterpart(s) for interface,
   edge-case, and packaging conventions; adopt what fits SigmaOS
   identity and record deliberate divergences in the wiki.

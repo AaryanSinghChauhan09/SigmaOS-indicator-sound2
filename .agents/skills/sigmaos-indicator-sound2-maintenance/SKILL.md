@@ -1,6 +1,6 @@
 ---
 name: sigmaos-indicator-sound2-maintenance
-description: Maintain SigmaOS-indicator-sound2 (system): Sound indicator alternate component
+description: "Maintain SigmaOS-indicator-sound2 (system): Sound indicator alternate component"
 ---
 
 # SigmaOS-indicator-sound2 Maintenance & Parity Skill

@@ -5,6 +5,10 @@
 - **Implementation:** Rust crate — 2 source file(s), ~192 non-empty LOC
 - **Tests:** `tests/` present
 
+## Status
+
+**alias**
+
 ## Build & Test
 
 ```sh

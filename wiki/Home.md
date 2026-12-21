@@ -4,7 +4,7 @@ Sound indicator alternate component
 
 ## Overview
 
-`SigmaOS-indicator-sound2` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-indicator-sound2` — audio output indicator backend. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

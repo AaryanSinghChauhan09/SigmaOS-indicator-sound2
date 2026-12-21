@@ -8,3 +8,6 @@ tier = 2
 canonical = "SigmaOS-player"
 consolidated_into = "SigmaOS-player"
 status = "alias"
+
+[maturity]
+status = "implemented"

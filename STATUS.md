@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Sound indicator alternate component
+- **Description:** audio output indicator backend
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-indicator-sound2` · Version `0.1.0` · Kind `component` · Category `unclassified`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

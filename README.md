@@ -1,6 +1,6 @@
 # SigmaOS-indicator-sound2
 
-- **Description:** Sound indicator alternate component
+- **Description:** audio output indicator backend
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~192 non-empty LOC
 - **Tests:** `tests/` present

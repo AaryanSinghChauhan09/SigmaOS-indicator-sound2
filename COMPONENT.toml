@@ -14,4 +14,4 @@ provides = ["sigmaos-indicator-sound2"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"

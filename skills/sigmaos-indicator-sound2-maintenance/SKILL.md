@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-indicator-sound2` code, tests, manife
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-indicator-sound2" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
